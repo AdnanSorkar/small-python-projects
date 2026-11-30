@@ -12,8 +12,14 @@ def valMsg(msg):
 
 
 def encrypt(msg, key):
+    totalDecVal = ""
     
-        
+    for k in msg:
+        number = ord(k) + key
+        decVal = chr(number)
+        totalDecVal += decVal
+    return totalDecVal
+    
     
 def decrypt(msg, key):
     print(msg, key)
