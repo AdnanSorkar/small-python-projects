@@ -15,9 +15,19 @@ def encrypt(msg, key):
     totalDecVal = ""
 
     for k in msg:
-        number = ord(k) - 65
-        newNumber = (number + key) % 26
-        decVal = chr(newNumber + 65)
+        if k.isupper():
+            number = ord(k) - 65
+            newNumber = (number + key) % 26
+            decVal = chr(newNumber + 65)
+
+        elif k.islower():
+            number = ord(k) - 97
+            newNumber = (number + key) % 26
+            decVal = chr(newNumber + 97)
+
+        else:
+            decVal = k
+
         totalDecVal += decVal
 
     return totalDecVal
