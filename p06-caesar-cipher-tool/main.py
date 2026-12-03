@@ -1,5 +1,5 @@
 
-from cipher import displayMenu, valMsg, encrypt, decrypt
+from cipher import displayMenu, encrypt, decrypt
 
 while True:
     menu = displayMenu()
@@ -13,10 +13,6 @@ while True:
 
         if not msg.strip():
             print("Entered empty input.")
-            continue
-
-        if not valMsg(msg):
-            print("Message can only contain letters and spaces.")
             continue
 
         keyNum = input("Enter shift key (1-25): ").strip()
@@ -38,10 +34,6 @@ while True:
 
         if not msg.strip():
             print("Entered empty input.")
-            continue
-
-        if not valMsg(msg):
-            print("Message can only contain letters and spaces.")
             continue
 
         keyNum = input("Enter shift key (1-25): ").strip()
