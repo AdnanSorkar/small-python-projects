@@ -9,7 +9,7 @@ while True:
     ch = input("\nSelect an option (1-3): ").strip()
 
     if ch == "1":
-        msg = input("Enter message to encrypt (only use letters): ")
+        msg = input("Enter message to encrypt: ")
 
         if not msg.strip():
             print("Entered empty input.")
@@ -30,7 +30,7 @@ while True:
         print(f"Encrypted message: {result}")
 
     elif ch == "2":
-        msg = input("Enter message to decrypt (only use letters): ")
+        msg = input("Enter message to decrypt: ")
 
         if not msg.strip():
             print("Entered empty input.")
