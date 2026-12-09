@@ -1,5 +1,9 @@
 def load_trip_data():
-    pass
+    with open("data/trips.txt", "r") as file:
+        record = []
+        for line in file:
+            record.append(line.strip())
+    return record
 
 
 def validate_trip_data():
