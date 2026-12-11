@@ -11,7 +11,8 @@ def validate_trip_data(records):
     invalidRecords = []
 
     for record in records:
-        print(record)
+        data = record.split(",")
+        print("Valid field count" if len(data) == 3 else "Invalid field count")
 
 
 def analyze_trip_data():
