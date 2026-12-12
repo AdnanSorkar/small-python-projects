@@ -9,10 +9,18 @@ def load_trip_data():
 def validate_trip_data(records):
     valid_records = []
     invalid_records = []
-
+    
     for record in records:
         data = record.split(",")
-        valid_records.append(record) if len(data) == 3 else invalid_records.append(record)
+
+        if len(data) == 3:
+            driver_name = data[0]
+            distance = data[1]
+            duration = data[2]
+            valid_records.append(record)
+        else:
+            invalid_records.append(record)
+        
     return valid_records, invalid_records
 
 def analyze_trip_data():
