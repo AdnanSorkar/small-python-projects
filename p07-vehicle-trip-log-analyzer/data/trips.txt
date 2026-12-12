@@ -1,0 +1,7 @@
+Adnan,120,2
+Sakib,85,1.5
+Jesia,200,3
+Jahan,0,0
+Ahanaf,150,2.5
+Fatema,abc,2
+Rafi,100
