@@ -7,13 +7,13 @@ def load_trip_data():
 
 
 def validate_trip_data(records):
-    validRecords = []
-    invalidRecords = []
+    valid_records = []
+    invalid_records = []
 
     for record in records:
         data = record.split(",")
-        print("Valid field count" if len(data) == 3 else "Invalid field count")
-
+        valid_records.append(record) if len(data) == 3 else invalid_records.append(record)
+    return valid_records, invalid_records
 
 def analyze_trip_data():
     pass
