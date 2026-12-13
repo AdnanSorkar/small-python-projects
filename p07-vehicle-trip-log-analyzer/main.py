@@ -17,10 +17,18 @@ def validate_trip_data(records):
             driver_name = data[0]
             distance = data[1]
             duration = data[2]
-            valid_records.append(record)
+            try:
+                distance = float(distance)
+                duration = float(duration)
+            except ValueError:
+                print("Invalid numbers.")
+                invalid_records.append(record)
+            else:
+                print("Valid numbers.")
+                valid_records.append(record)
         else:
+            print("Not added. Enter three data.")
             invalid_records.append(record)
-        
     return valid_records, invalid_records
 
 def analyze_trip_data():
