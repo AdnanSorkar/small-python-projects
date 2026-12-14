@@ -11,12 +11,12 @@ def validate_trip_data(records):
     invalid_records = []
     
     for record in records:
-        data = record.split(",")
+        data1 = record.split(",")
 
-        if len(data) == 3:
-            driver_name = data[0]
-            distance = data[1]
-            duration = data[2]
+        if len(data1) == 3:
+            driver_name = data1[0]
+            distance = data1[1]
+            duration = data1[2]
             try:
                 distance = float(distance)
                 duration = float(duration)
@@ -31,8 +31,14 @@ def validate_trip_data(records):
             invalid_records.append(record)
     return valid_records, invalid_records
 
-def analyze_trip_data():
-    pass
+def analyze_trip_data(valid_records):
+    for valid in valid_records:
+        data2 = valid.split(",")
+        print(f"Driver name : {data2[0]}")
+        print(f"Distance : {data2[1]}")
+        print(f"Duration : {data2[2]}")
+                
+    return valid_records
 
 
 def calculate_trip_statistics():
