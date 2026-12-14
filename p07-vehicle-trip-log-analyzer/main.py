@@ -24,8 +24,8 @@ def validate_trip_data(records):
                 print("Invalid numbers.")
                 invalid_records.append(record)
             else:
-                print("Valid numbers.")
-                valid_records.append(record)
+                if distance > 0 and duration > 0:  valid_records.append(record)
+                else:  invalid_records.append(record)
         else:
             print("Not added. Enter three data.")
             invalid_records.append(record)
