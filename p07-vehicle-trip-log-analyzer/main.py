@@ -32,13 +32,19 @@ def validate_trip_data(records):
     return valid_records, invalid_records
 
 def analyze_trip_data(valid_records):
+    analyzed_records = []
+    
     for valid in valid_records:
         data2 = valid.split(",")
+        distance = float(data2[1])
+        duration = float(data2[2])
         print(f"Driver name : {data2[0]}")
-        print(f"Distance : {data2[1]}")
-        print(f"Duration : {data2[2]}")
-                
-    return valid_records
+        print(f"Distance : {distance}")
+        print(f"Duration : {duration}")
+        
+        avr_speed = (distance / duration)
+        print(f"Average speed : {avr_speed} km/h")
+    return analyzed_records
 
 
 def calculate_trip_statistics():
