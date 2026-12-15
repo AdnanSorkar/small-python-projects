@@ -36,14 +36,16 @@ def analyze_trip_data(valid_records):
     
     for valid in valid_records:
         data2 = valid.split(",")
+        driver_name = data2[0]
         distance = float(data2[1])
         duration = float(data2[2])
-        print(f"Driver name : {data2[0]}")
+        print(f"Driver name : {driver_name}")
         print(f"Distance : {distance}")
         print(f"Duration : {duration}")
         
         avr_speed = (distance / duration)
         print(f"Average speed : {avr_speed} km/h")
+        analyzed_records.append([driver_name, distance, duration, avr_speed])
     return analyzed_records
 
 
