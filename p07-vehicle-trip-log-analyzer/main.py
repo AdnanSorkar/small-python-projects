@@ -56,8 +56,12 @@ def calculate_trip_statistics(analyzed_records):
     durations = [record[2] for record in analyzed_records]
     total_duration = sum(durations)
     
+    overall_avr_speed = total_distance / total_duration
     
-    return total_distance, total_duration, total_avr_speed
+    avr_speeds = [record[3] for record in analyzed_records]
+    highest_avr_speed = max(avr_speeds)
+    
+    return total_distance, total_duration, overall_avr_speed, highest_avr_speed
 
 
 def display_trip_summary():
