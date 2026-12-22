@@ -49,8 +49,15 @@ def analyze_trip_data(valid_records):
     return analyzed_records
 
 
-def calculate_trip_statistics():
-    pass
+def calculate_trip_statistics(analyzed_records):
+    
+    distances = [record[1] for record in analyzed_records]
+    total_distance = sum(distances)
+    durations = [record[2] for record in analyzed_records]
+    total_duration = sum(durations)
+    
+    
+    return total_distance, total_duration, total_avr_speed
 
 
 def display_trip_summary():
