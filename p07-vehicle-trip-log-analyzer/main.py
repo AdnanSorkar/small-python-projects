@@ -67,7 +67,12 @@ def calculate_trip_statistics(analyzed_records):
 def display_trip_summary(valid_records, invalid_records, statistics):
     print("Total valid trips:", len(valid_records))
     print("Total invalid trips:", len(invalid_records))
+    total_distance, total_duration, overall_avr_speed, highest_avr_speed = statistics
     
+    print(f"Total distance: {total_distance} km")
+    print(f"Total driving duration: {total_duration} hours")
+    print(f"Overall average speed: {overall_avr_speed} km/h")
+    print(f"Highest average speed: {highest_avr_speed} km/h")
 
 
 def main():
