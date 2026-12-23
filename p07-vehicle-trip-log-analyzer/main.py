@@ -64,8 +64,10 @@ def calculate_trip_statistics(analyzed_records):
     return total_distance, total_duration, overall_avr_speed, highest_avr_speed
 
 
-def display_trip_summary():
-    pass
+def display_trip_summary(valid_records, invalid_records, statistics):
+    print("Total valid trips:", len(valid_records))
+    print("Total invalid trips:", len(invalid_records))
+    
 
 
 def main():
